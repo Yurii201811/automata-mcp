@@ -59,7 +59,7 @@ pnpm test:throttle    # sign-in/code throttles can't be flushed (node --test)
 pnpm test:telegram-bridges  # which Telegram bridges are the deployment's (node --test)
 pnpm test:telegram-search   # Telegram search-term classification + CJK class = migration 0010 (node --test)
 pnpm test:interactive # WhatsApp buttons/list/template text in reads (node --test)
-pnpm test:jid         # read-messages/search-messages refuse a bare number as jid (node --test)
+pnpm test:jid         # WhatsApp read/search/media-download refuse a bare number as jid (node --test)
 pnpm build            # production build -> apps/web/.output/
 pnpm listings:check   # directory listings agree with package.json version + tool names
 pnpm release:version X.Y.Z   # write version into package.json + every listing
@@ -104,7 +104,7 @@ apps/web/                    Nuxt 4 app. srcDir = app/. Own Dockerfile (context 
                              mcp-kind-tool, mcp-clients, mcp-rate-limit, token-bucket, redis, tool-calls, telegram, telegram-bridges, telegram-search, telegram-db,
                              telegram-instances, imap-client, imap-sync, imap-db, unpaired-reaper, lid-guard,
                              email-verification, password-reset,
-                             mail-format, whatsapp-groups, whatsapp-identity, whatsapp-interactive, mfa, totp,
+                             mail-format, chat-jid, whatsapp-groups, whatsapp-identity, whatsapp-interactive, mfa, totp,
                              webauthn, entitlements, hosted-events, cloud, mcp-scope, send-ack,
                              signup-policy, login-throttle, lookup-cache, deadline,
                              body-limit, search-terms, html-text, pg-socket, shared-cache,
